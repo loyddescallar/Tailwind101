@@ -8,63 +8,168 @@
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
 
-  <body class="flex items-center justify-center min-h-screen
-              bg-gradient-to-br from-gray-600 to-gray-800 
+  <body class="bg-gradient-to-br from-gray-600 to-gray-800 
               md:from-blue-600 md:to-blue-800 
               lg:from-green-600 lg:to-green-800 
-              xl:from-red-600 xl:to-red-800">
-    <div class="bg-white shadow-xl rounded-2xl overflow-hidden max-w-md w-full hover:scale-105 transition-transform duration-300">
-      
-      <!-- Header / Banner -->
-      <div class="bg-gradient-to-r from-red-500 to-red-700 h-32 relative">
-        <img 
-          src="Iron-Man-Portrait.jpg" 
-          alt="Profile Picture" 
-          class="w-28 h-28 
-                 md:w-32 md:h-32 
-                 lg:w-36 lg:h-36 
-                 xl:w-40 xl:h-40
-                 rounded-full border-4 border-white shadow-md 
-                 absolute left-1/2 -bottom-16 transform -translate-x-1/2 object-cover
-                 transition-all duration-300"
-        />
-      </div>
+              xl:from-red-600 xl:to-red-800 min-h-screen">
 
-      <!-- Body Content -->
-      <div class="pt-24 pb-8 px-8 text-center">
-        <!-- Name -->
-        <h1 class="text-2xl font-bold 
-                   text-gray-900 md:text-blue-900 lg:text-green-900 xl:text-white">
-          Descallar Loyd Kristian G.
-        </h1>
+    <!-- Profile Card Section -->
+    <div class="flex justify-center items-center py-16">
+      <div class="bg-white xl:bg-gray-900 shadow-xl rounded-2xl overflow-hidden max-w-md w-full hover:scale-105 transition-transform duration-300">
+        
+        <!-- Header / Banner -->
+        <div class="bg-gradient-to-r from-red-500 to-red-700 h-40 relative">
+          <!-- Mobile (Iron Man) -->
+          <img 
+            src="Iron-Man-Portrait.jpg" 
+            alt="Iron Man" 
+            class="w-36 h-36 rounded-full border-4 border-white shadow-md 
+                   absolute left-1/2 -bottom-20 transform -translate-x-1/2 object-cover
+                   transition-all duration-300 block md:hidden"
+          />
 
-        <!-- Location -->
-        <h3 class="text-sm italic 
-                   text-red-600 md:text-blue-600 lg:text-green-600 xl:text-yellow-400 mb-4">
-          Lives in Langgangan, Balayan, Batangas
-        </h3>
+          <!-- Tablet (Toni Gonzaga) -->
+          <img 
+            src="toni gonzaga.jpg" 
+            alt="Toni Gonzaga" 
+            class="w-40 h-40 rounded-full border-4 border-white shadow-md 
+                   absolute left-1/2 -bottom-24 transform -translate-x-1/2 object-cover
+                   transition-all duration-300 hidden md:block lg:hidden"
+          />
 
-        <!-- About -->
-        <p class="text-gray-700 md:text-blue-700 lg:text-green-700 xl:text-white 
-                  font-medium mb-6 leading-relaxed text-sm md:text-base lg:text-lg">
-          Bachelor of Science in Information Technology Student at Batangas State
-          University - TNEU (Balayan Campus).  
-          My dream is to become a skilled full-stack developer.
-        </p>
+          <!-- Laptop (Toni Fowler) -->
+          <img 
+            src="Toni_fowler.webp" 
+            alt="Toni Fowler" 
+            class="w-44 h-44 rounded-full border-4 border-white shadow-md 
+                   absolute left-1/2 -bottom-28 transform -translate-x-1/2 object-cover
+                   transition-all duration-300 hidden lg:block xl:hidden"
+          />
 
-        <!-- Hobbies -->
-        <p class="text-xl font-bold mb-2 
-                   text-red-900 md:text-blue-900 lg:text-green-900 xl:text-white">
-          Things I like to do:
-        </p>
-        <ul class="list-disc list-inside text-left
-                   text-gray-900 md:text-blue-900 lg:text-green-900 xl:text-white
-                   text-sm md:text-base lg:text-lg font-semibold space-y-1">
-          <li>Playing Billiards</li>
-          <li>Playing Online Games</li>
-          <li>Watching Motorcycle Content</li>
-        </ul>
+          <!-- Desktop (Rey Mysterio) -->
+          <img 
+            src="rey mysterio.png" 
+            alt="Rey Mysterio" 
+            class="w-48 h-48 rounded-full border-4 border-white shadow-md 
+                   absolute left-1/2 -bottom-32 transform -translate-x-1/2 object-cover
+                   transition-all duration-300 hidden xl:block"
+          />
+        </div>
+
+        <!-- Body Content -->
+        <div class="pt-32 pb-8 px-8 text-center">
+          <h1 class="text-2xl font-bold 
+                     text-gray-900 md:text-blue-900 lg:text-green-900 xl:text-white">
+            Descallar Loyd Kristian G.
+          </h1>
+          <h3 class="text-sm italic 
+                     text-red-600 md:text-blue-600 lg:text-green-600 xl:text-yellow-400 mb-4">
+            Lives in Langgangan, Balayan, Batangas
+          </h3>
+          <p class="text-gray-700 md:text-blue-700 lg:text-green-700 xl:text-white 
+                    font-medium mb-6 leading-relaxed text-sm md:text-base lg:text-lg">
+            Bachelor of Science in Information Technology Student at Batangas State
+            University - TNEU (Balayan Campus).  
+            My dream is to become a skilled full-stack developer.
+          </p>
+          <p class="text-xl font-bold mb-2 
+                     text-red-900 md:text-blue-900 lg:text-green-900 xl:text-white">
+            Things I like to do:
+          </p>
+          <ul class="list-disc list-inside text-left
+                     text-gray-900 md:text-blue-900 lg:text-green-900 xl:text-white
+                     text-sm md:text-base lg:text-lg font-semibold space-y-1">
+            <li>Playing Billiards</li>
+            <li>Playing Online Games</li>
+            <li>Watching Motorcycle Content</li>
+          </ul>
+        </div>
       </div>
     </div>
+
+    <!-- Grid Section -->
+    <section class="p-10 w-full max-w-6xl mx-auto">
+      <h1 class="text-center text-2xl font-bold mb-8">✨ My Grid System</h1>
+
+      <!-- Grid Container -->
+      <div class="grid grid-cols-12 gap-4">
+
+        <!-- Full width -->
+        <div class="col-span-12 bg-blue-200 p-6 text-center rounded-lg shadow">
+          <img src="Lana Rhoades.jpg" alt="Lana Rhoades" 
+               class="mx-auto mb-3 w-40 h-40 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Lana Rhoades</p>
+        </div>
+
+        <!-- Half width -->
+        <div class="col-span-6 bg-green-200 p-6 text-center rounded-lg shadow">
+          <img src="Blair williams.jpg_large" alt="Blair Williams"
+               class="mx-auto mb-3 w-32 h-32 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Blair Williams</p>
+        </div>
+
+        <div class="col-span-6 bg-green-300 p-6 text-center rounded-lg shadow">
+          <img src="mia melano.webp" alt="Mia Melano"
+               class="mx-auto mb-3 w-32 h-32 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Mia Melano</p>
+        </div>
+
+        <!-- Thirds -->
+        <div class="col-span-4 bg-pink-200 p-6 text-center rounded-lg shadow">
+          <img src="Mia malkova.webp" alt="Mia Malkova"
+               class="mx-auto mb-3 w-32 h-32 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Mia Malkova</p>
+        </div>
+
+        <div class="col-span-4 bg-pink-300 p-6 text-center rounded-lg shadow">
+          <img src="wally bayola.jpg" alt="Wally Bayola"
+               class="mx-auto mb-3 w-32 h-32 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Wally Bayola</p>
+        </div>
+
+        <div class="col-span-4 bg-pink-400 p-6 text-center rounded-lg shadow">
+          <img src="undertaker.jpg" alt="Undertaker"
+               class="mx-auto mb-3 w-32 h-32 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Undertaker</p>
+        </div>
+
+        <!-- Quarters -->
+        <div class="col-span-3 bg-yellow-200 p-6 text-center rounded-lg shadow">
+          <img src="hulk hogan.jpg" alt="Hulk Hogan"
+               class="mx-auto mb-3 w-28 h-28 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Hulk Hogan</p>
+        </div>
+
+        <div class="col-span-3 bg-yellow-300 p-6 text-center rounded-lg shadow">
+          <img src="lebron.png" alt="Lebron James"
+               class="mx-auto mb-3 w-28 h-28 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Lebron James</p>
+        </div>
+
+        <div class="col-span-3 bg-yellow-400 p-6 text-center rounded-lg shadow">
+          <img src="shawn.jpg" alt="Shawn Michaels"
+               class="mx-auto mb-3 w-28 h-28 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Shawn Michaels</p>
+        </div>
+
+        <div class="col-span-3 bg-yellow-500 p-6 text-center rounded-lg shadow">
+          <img src="Triple-H-No-Background.png" alt="Triple H"
+               class="mx-auto mb-3 w-28 h-28 object-cover rounded-full shadow-lg">
+          <p class="text-lg font-bold">Triple H</p>
+        </div>
+
+        <!-- Responsive Example -->
+        <div class="col-span-12 md:col-span-6 lg:col-span-4 bg-purple-200 p-6 text-center rounded-lg shadow">
+          <p class="text-lg font-bold">Responsive 1</p>
+        </div>
+        <div class="col-span-12 md:col-span-6 lg:col-span-4 bg-purple-300 p-6 text-center rounded-lg shadow">
+          <p class="text-lg font-bold">Responsive 2</p>
+        </div>
+        <div class="col-span-12 md:col-span-12 lg:col-span-4 bg-purple-400 p-6 text-center rounded-lg shadow">
+          <p class="text-lg font-bold">Responsive 3</p>
+        </div>
+
+      </div>
+    </section>
   </body>
 </html>
