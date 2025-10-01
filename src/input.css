@@ -1,1 +1,31 @@
 @import "tailwindcss";
+
+
+/* Profile / Grid images */
+.bello-mat {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0.75rem; /* mb-3 */
+  border-radius: 9999px;  /* rounded-full */
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1),
+              0 4px 6px -2px rgba(0,0,0,0.05); /* shadow-lg */
+  object-fit: cover; /* object-cover */
+  display: block;
+}
+
+/* Titles / Names under images */
+.bello-jermar {
+  font-size: 1.125rem; /* text-lg */
+  font-weight: 700;    /* font-bold */
+  text-align: center;
+  margin: 0;
+}
+
+/* Grid card container wrapper */
+.bello-lawrence {
+  padding: 1.5rem; /* p-6 */
+  text-align: center;
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1),
+              0 1px 2px rgba(0,0,0,0.06); /* shadow */
+}
